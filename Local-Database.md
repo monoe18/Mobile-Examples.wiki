@@ -6,4 +6,4 @@ https://developer.android.com/training/data-storage/room
 
 https://developer.android.com/training/data-storage/sqlite (Potentially, but try to avoid)
 
-You can use the framework provided in the example as a base to start of 
+You can use the framework provided in the example as a base to start your own database but make sure you understand how room works.
