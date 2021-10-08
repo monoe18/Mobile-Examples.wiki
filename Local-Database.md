@@ -4,8 +4,6 @@ The LocalDatabase example shows a very basic setup of this, but in order to unde
 
 https://developer.android.com/training/data-storage/room
 
-Potentially, but try to avoid:
- 
-https://developer.android.com/training/data-storage/sqlite
+https://developer.android.com/training/data-storage/sqlite (Potentially, but try to avoid)
 
 You can use the framework provided in the example as a base to start of 
